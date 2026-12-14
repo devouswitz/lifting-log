@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setform Support</title>
+<style>
+:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#6e6e73;--bg:#fff;--line:#d2d2d7;--link:#0a5fb8}
+@media (prefers-color-scheme:dark){:root{--fg:#f5f5f7;--muted:#a1a1a6;--bg:#121214;--line:#3a3a3c;--link:#64a8ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:42rem;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding:.75rem 0 1rem;border-bottom:1px solid var(--line);font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+nav a[aria-current]{color:var(--fg);font-weight:600}
+a{color:var(--link)}
+h1{font-size:1.75rem;line-height:1.2;margin:1.5rem 0 .5rem}
+h2{font-size:1.2rem;margin:2rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p,li{margin:.5rem 0}
+ul,ol{padding-left:1.25rem}
+.table{overflow-x:auto;margin:.75rem 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:.5rem .75rem .5rem 0;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">Setform</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+<h1>Setform Support</h1>
+<h2>Contact</h2>
+<p>Email <a href="mailto:devouswitz@proton.me">devouswitz@proton.me</a>. Say which iPhone or iPad you use, its iOS version and the version shown at the bottom of Setform's Settings, and describe what you did and what you saw. A screenshot helps.</p>
+<h2>Backup and sync</h2>
+<p>Setform keeps your library on your device. In Settings, under Backup and sync, you can also have it write copies to a folder you choose. Both switches are off until you turn them on.</p>
+<ul>
+<li><strong>Folder.</strong> Tap Folder and choose a folder. For sync between devices, choose a folder in iCloud Drive. Setform creates a folder named "Lifting Sync" inside it.</li>
+<li><strong>Automatic Backup.</strong> Keeps the latest backup and one backup a day for the last 14 days for each device, in Lifting Sync, Backups. A backup holds your whole library, including a workout in progress and your settings. Any folder works for backups, including one in On My iPhone.</li>
+<li><strong>Sync Between Devices.</strong> Choose the same iCloud Drive folder on each iPhone and iPad and turn this on on each. Exercises, programs, days, finished workouts and body weight entries merge across them. Settings such as units, colors, plate sizes and rest times stay separate on each device. A workout in progress stays on its device and merges after you finish it.</li>
+<li><strong>Sync Now.</strong> Setform also checks the folder by itself while it is open: when you open it, after each change and every 30 seconds. iCloud Drive decides when files upload and download, so a change can take a while to reach another device.</li>
+<li>Before a merge changes your library, Setform saves a copy of the library as it was in Lifting Sync, Recovery, keeping the last 30 for each device.</li>
+<li>The folder never holds values read from Apple Health. Each device reads its own from Apple Health.</li>
+</ul>
+<p>To stop, turn both switches off or tap Disconnect Folder. Neither deletes the files in the folder; delete the Lifting Sync folder in the Files app to remove them.</p>
+<h3>Messages under Sync Now</h3>
+<div class="table"><table>
+<thead><tr><th>Message</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Saved</td><td>Nothing. The last check finished.</td></tr>
+<tr><td>Starts with "Backup saved."</td><td>The backup was written; only the merge with other devices did not finish. The rest of the message says why.</td></tr>
+<tr><td>Waiting for iCloud Drive to download device data.</td><td>Another device's file has not downloaded yet. Keep Setform open with an internet connection, or open the folder in the Files app; Setform carries on by itself.</td></tr>
+<tr><td>Device merge waits until the workout ends.</td><td>Finish the workout; the merge runs after it. Backups still save.</td></tr>
+<tr><td>Choose the backup folder again to renew access.</td><td>Tap Folder and choose the same folder.</td></tr>
+<tr><td>The backup folder is unavailable.</td><td>Check in the Files app that the folder still exists and that iCloud Drive is on, then tap Sync Now.</td></tr>
+<tr><td>Conflicting sync revisions. Local data was preserved.</td><td>Your data on this device is unchanged. If another iPhone was set up from this iPhone's backup, tap Disconnect Folder on the one you no longer use, then email me.</td></tr>
+<tr><td>Sync needs review because devices edited related records. All device copies and local data were preserved.</td><td>Your data is unchanged. Email me with the version shown in Settings.</td></tr>
+</tbody></table></div>
+<h2>Export your data</h2>
+<p>These are in Setform's Settings, under Data:</p>
+<ul>
+<li><strong>Export Backup</strong> saves your whole library as one JSON file: programs, days, exercises, every workout, body weight entries, settings, a workout in progress, and the values read from Apple Health. Restore Backup reads this file.</li>
+<li><strong>Export Logged Sets as CSV</strong> saves every logged set as a spreadsheet file, with dates, weights, reps, times, distances and notes, and each workout's calories and heart rate when it has them.</li>
+<li><strong>Restore Backup</strong> replaces everything in Setform on this device with a backup file you choose.</li>
+<li><strong>Import Workout Data</strong> adds workouts or programs from a CSV or JSON file, including exports from Strong, Hevy and FitNotes, without replacing anything.</li>
+</ul>
+<p>To share one day or program, use Export CSV in the ••• menu on the day's screen, or on the program's edit screen (Train, Programs, then the info button beside the program).</p>
+<p>iOS asks where to save each file. To get a file to another device, save it to iCloud Drive, or save it to Files and AirDrop it.</p>
+<h2>Move to a new iPhone or iPad</h2>
+<p>Use one of these three ways.</p>
+<h3>Transfer everything from the old device</h3>
+<p>Quick Start, or restoring the new device from an iCloud or computer backup of the old one, brings Setform back with all its data, including settings and Apple Health values.</p>
+<p>If you use Backup and sync and will keep using the old device, open Setform on the old device and tap Disconnect Folder there, so only one device writes to the folder under that device's name. If Setform on the new device asks you to choose the folder again, choose the same one.</p>
+<h3>Export and restore a backup</h3>
+<ol>
+<li>On the old device, in Setform's Settings, tap Export Backup and save the file to iCloud Drive, or save it to Files and AirDrop it.</li>
+<li>On the new device, install Setform, open Settings, tap Restore Backup, choose the file and tap Replace All Data.</li>
+<li>If the Apple Health switches show On, turn each one off and on again, so iOS asks for permission on this device.</li>
+<li>If you use Backup and sync, tap Folder, choose your folder and turn the switches back on.</li>
+</ol>
+<h3>Use your sync folder</h3>
+<p>This works if Sync Between Devices was on with an iCloud Drive folder.</p>
+<ol>
+<li>To bring your settings too, tap Restore Backup on the new device and choose the newest file ending in "-latest.json" in Lifting Sync, Backups, then tap Replace All Data. If the Apple Health switches then show On, turn each one off and on again.</li>
+<li>Tap Folder, choose the same folder and turn on Sync Between Devices. Your exercises, programs, days, finished workouts and body weight entries arrive once iCloud Drive has downloaded them.</li>
+<li>Apple Health values are not in the folder. With Add Calories from Apple Health on, the new device reads them again for workouts from the last 60 days; older values come back only with one of the other two ways.</li>
+</ol>
+<h2>Apple Health</h2>
+<ul>
+<li><strong>Add Calories from Apple Health.</strong> When a workout recorded by an Apple Watch or another app overlaps a Setform workout, Setform adds its calories and average heart rate to that workout. A watch workout matches when at least half of it falls within the Setform workout, give or take 10 minutes. Setform looks at workouts from the last 60 days.</li>
+<li><strong>Save Workouts to Apple Health.</strong> Setform saves a finished workout to Apple Health about 10 minutes after you finish, or the next time you open Setform after that, and only for time nothing else recorded, so the same workout does not appear twice in Fitness. Saving starts with workouts finished after you turn it on.</li>
+<li><strong>A wrong match.</strong> In History, open the workout's edit screen and tap Remove Apple Health Match.</li>
+<li><strong>What Setform may read or save.</strong> In the Health app, tap your profile picture, then Apps under Privacy, then Setform.</li>
+</ul>
+<h2>Delete your data</h2>
+<ul>
+<li><strong>One workout.</strong> In History, open the workout, tap Edit, then Delete Workout. Setform also deletes the workout it saved to Apple Health for it.</li>
+<li><strong>Everything on one device.</strong> Delete the Setform app.</li>
+<li><strong>Backup and sync folder.</strong> Delete the Lifting Sync folder in the Files app, then delete it from Recently Deleted.</li>
+<li><strong>Exported files.</strong> Delete them where you saved them.</li>
+<li><strong>Workouts Setform saved to Apple Health.</strong> In the Health app: Browse, Activity, Workouts, Show All Data, Edit.</li>
+</ul>
+<h2>Privacy</h2>
+<p>Setform has no account and sends nothing to me. The <a href="privacy.html">privacy policy</a> explains what it stores and where.</p>
+</main>
+</body>
+</html>
